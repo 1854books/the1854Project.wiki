@@ -1,0 +1,1 @@
+Bernier, François. “Nouvelle division de la terre par les différentes espèces ou races d’hommes qui l’habitent.” Journal des sçavans, 1684.

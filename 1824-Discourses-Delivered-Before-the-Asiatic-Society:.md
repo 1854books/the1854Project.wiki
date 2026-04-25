@@ -1,0 +1,1 @@
+Jones, William. _Discourses Delivered Before the Asiatic Society: And Miscellaneous Papers, On the Religion, Poetry, Literature, Etc., of the Nations of India_. Edited by F. Elmes, Charles S. Arnold, 1824.

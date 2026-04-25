@@ -1,0 +1,1 @@
+Schlegel, Friedrich. _Über die Sprache und Weisheit der Indier_. 1808–1815. Reprint, Leipzig: Brockhaus, 1838.
